@@ -15,7 +15,7 @@ I'm a developer passionate about building beautiful things on the web.
 I love clean code, good design, and strawberry milk.
 
 - 🌸 Currently working on: **a secret for now ;)**
-- 🌿 Learning: **Livewire · Laravel · UI/UX**
+- 🌿 Learning: **How to be a good employee**
 - 💌 Reach me: **jairellemangune17@gmail.com**
 
 ⊱ ─────────────────────────────────────── ⋅ʚ♡ɞ⋅ ─────────────────────────────────────── ⊰
